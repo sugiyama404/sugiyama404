@@ -51,7 +51,7 @@ My core value lies in **Technical Decision Making and Explainable Architecture**
 
 ### Languages
 
-Python / TypeScript / JavaScript / Go / Java / PHP / SQL / Bash / Batch / HCL / Power Fx
+Python / TypeScript / JavaScript / Go / Java / PHP / SQL / Bash / Batch / HCL / Power Fx / Office Scripts
 
 ### Frameworks & Libraries
 
@@ -209,6 +209,6 @@ I architect and deliver robust, multi-tenant cloud ecosystems that treat the **P
 * Backend Engineer
 * Architecture design–oriented roles
 
----
+
 
 💡 *Good architecture is not about being clever. It's about being explainable.*
